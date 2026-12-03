@@ -29,7 +29,7 @@ app.use(rateLimiter)
 
 
 
-app.use("/api/notes", rateLimiter, NotesRoutes);
+app.use("/api/notes", NotesRoutes);
 
 if (process.env.NODE_ENV === "production") {
     app.use(express.static(frontendPath));
